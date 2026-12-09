@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "eval-archive-mcp"
+version = "0.1.0"
+description = "Read-only MCP server for versioned evaluation aggregates"
+requires-python = ">=3.11"
+readme = "README.md"
+dependencies = ["mcp==2.3.0", "pydantic==2.14.4"]
+
+[project.scripts]
+eval-archive-mcp = "eval_mcp:main"
+
+[tool.setuptools]
+py-modules = ["eval_archive", "eval_mcp"]
