@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "runs": {
+    "baseline": "baseline.json",
+    "narrow-candidate": "narrow.json",
+    "different-suite": "other.json"
+  },
+  "directions": {
+    "multi.exact": "higher",
+    "guard.false_accept": "lower",
+    "direct.exact": "higher",
+    "work.mean_search_calls": "lower"
+  }
+}

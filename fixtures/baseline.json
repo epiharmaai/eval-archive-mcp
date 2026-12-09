@@ -1,0 +1,10 @@
+{
+  "schema_version": 1,
+  "dataset": "demo-qa-v1",
+  "metrics": {
+    "multi.exact": {"value": 1.0, "n": 6},
+    "guard.false_accept": {"value": 0.0, "n": 4},
+    "direct.exact": {"value": 1.0, "n": 8},
+    "work.mean_search_calls": {"value": 2.0, "n": 18}
+  }
+}
